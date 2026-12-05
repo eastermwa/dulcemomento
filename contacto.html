@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contáctanos | Dulce Momento</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+     <nav class="navbar navbar-expand-lg navbar-dark menu-principal">
+        <div class="container">
+<a class="navbar-brand marca" href="index.html">
+    <i class="bi bi-gem icono-marca"></i>
+    Dulce <span>Momento</span>
+</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="productos.html">Servicios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contacto.html">Contáctanos</a>
+                    </li>
+<li class="nav-item">
+    <a class="nav-link" href="#"
+       data-bs-toggle="modal"
+       data-bs-target="#modalSitios">
+        Sitios de interés
+    </a>
+</li>
+
+<li class="nav-item">
+    <a class="nav-link" href="#"
+       data-bs-toggle="modal"
+       data-bs-target="#modalLogin">
+        Iniciar sesión
+    </a>
+</li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+<!-- PORTADA -->
+<section class="portada-contacto">
+    <div class="contenido-portada-contacto">
+        <p>ESTAMOS AQUÍ PARA TI</p>
+
+        <h1>
+            Comencemos a crear
+            <span>tu historia</span>
+        </h1>
+
+        <p>
+            Cuéntanos cómo imaginas tu día especial.
+            Nos encantará acompañarte.
+        </p>
+    </div>
+</section>
+
+<!-- INTRODUCCIÓN -->
+<section class="introduccion-contacto">
+    <div class="container text-center">
+
+        <p class="etiqueta-dorada">HABLEMOS DE TU BODA</p>
+
+        <h2 class="titulo-contacto">
+            El primer paso hacia
+            <span>un día inolvidable</span>
+        </h2>
+
+        <div class="linea-dorada"></div>
+
+        <p class="texto-introduccion-contacto">
+            Estamos felices de conocer tu historia y ayudarte a convertir tus
+            sueños en una celebración única. Escríbenos y empecemos a planear
+            juntos.
+        </p>
+
+    </div>
+</section>
+
+<!-- INFORMACIÓN Y FORMULARIO -->
+<section class="seccion-contacto">
+    <div class="container">
+
+        <div class="row g-5 align-items-stretch">
+
+            <!-- INFORMACIÓN DE CONTACTO -->
+            <div class="col-lg-5">
+
+                <div class="informacion-contacto">
+
+                    <p class="etiqueta-dorada">DULCE MOMENTO</p>
+
+                    <h2>
+                        Nos encantará
+                        <span>escucharte</span>
+                    </h2>
+
+                    <p class="descripcion-informacion-contacto">
+                        Cada gran celebración comienza con una conversación.
+                        Estamos aquí para resolver tus dudas y acompañarte
+                        en cada detalle.
+                    </p>
+
+                    <div class="dato-contacto">
+                        <i class="bi bi-envelope"></i>
+                        <div>
+                            <h3>Correo electrónico</h3>
+                            <p>asesoria@dulcemomento.com</p>
+                        </div>
+                    </div>
+
+                    <div class="dato-contacto">
+                        <i class="bi bi-telephone"></i>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+57 3046429313</p>
+                        </div>
+                    </div>
+
+                    <div class="dato-contacto">
+                        <i class="bi bi-geo-alt"></i>
+                        <div>
+                            <h3>Ubicación</h3>
+                            <p>Medellín, Colombia</p>
+                        </div>
+                    </div>
+
+                    <div class="redes-contacto">
+                        <h3>Síguenos en redes</h3>
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="#" aria-label="WhatsApp">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- FORMULARIO BOOTSTRAP -->
+            <div class="col-lg-7">
+
+                <div class="formulario-contacto">
+
+                    <h2>Cuéntanos sobre tu evento</h2>
+
+                    <p>
+                        Completa los siguientes datos y nos pondremos
+                        en contacto contigo.
+                    </p>
+
+                    <form id="formularioContacto">
+
+                        <div class="row g-3">
+
+                            <!-- NOMBRE -->
+                            <div class="col-12 col-md-6">
+                                <label for="nombre" class="form-label">
+                                    Nombre completo
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="nombre"
+                                    maxlength="80"
+                                    placeholder="Ingresa tu nombre"
+                                    required>
+                            </div>
+
+                            <!-- CORREO -->
+                            <div class="col-12 col-md-6">
+                                <label for="correo" class="form-label">
+                                    Correo electrónico
+                                </label>
+
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    id="correo"
+                                    maxlength="120"
+                                    placeholder="ejemplo@correo.com"
+                                    required>
+                            </div>
+
+                            <!-- TELÉFONO -->
+                            <div class="col-12 col-md-6">
+                                <label for="telefono" class="form-label">
+                                    Teléfono
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    class="form-control"
+                                    id="telefono"
+                                    maxlength="20"
+                                    placeholder="Ingresa tu teléfono"
+                                    required>
+                            </div>
+
+                            <!-- FECHA -->
+                            <div class="col-12 col-md-6">
+                                <label for="fecha" class="form-label">
+                                    Fecha de la boda
+                                </label>
+
+                                <input
+                                    type="date"
+                                    class="form-control"
+                                    id="fecha">
+                            </div>
+
+                            <!-- INVITADOS -->
+                            <div class="col-12 col-md-6">
+                                <label for="invitados" class="form-label">
+                                    Número de invitados
+                                </label>
+
+                                <select
+                                    class="form-select"
+                                    id="invitados"
+                                    required>
+
+                                    <option value="" selected disabled>
+                                        Selecciona una opción
+                                    </option>
+
+                                    <option value="Menos de 50">
+                                        Menos de 50
+                                    </option>
+
+                                    <option value="50 a 100">
+                                        50 a 100
+                                    </option>
+
+                                    <option value="100 a 200">
+                                        100 a 200
+                                    </option>
+
+                                    <option value="Más de 200">
+                                        Más de 200
+                                    </option>
+
+                                </select>
+                            </div>
+
+                            <!-- SERVICIO -->
+                            <div class="col-12 col-md-6">
+                                <label for="servicio" class="form-label">
+                                    Servicio de interés
+                                </label>
+
+                                <select
+                                    class="form-select"
+                                    id="servicio"
+                                    required>
+
+                                    <option value="" selected disabled>
+                                        Selecciona un servicio
+                                    </option>
+
+                                    <option value="Organización integral">
+                                        Organización integral
+                                    </option>
+
+                                    <option value="Decoración y ambientación">
+                                        Decoración y ambientación
+                                    </option>
+
+                                    <option value="Selección de locaciones">
+                                        Selección de locaciones
+                                    </option>
+
+                                    <option value="Catering y banquetes">
+                                        Catering y banquetes
+                                    </option>
+
+                                    <option value="Fotografía y video">
+                                        Fotografía y video
+                                    </option>
+
+                                    <option value="Coordinación del gran día">
+                                        Coordinación del gran día
+                                    </option>
+
+                                    <option value="Todos los servicios">
+                                        Todos los servicios
+                                    </option>
+
+                                </select>
+                            </div>
+
+                            <!-- MENSAJE -->
+                            <div class="col-12">
+                                <label for="mensaje" class="form-label">
+                                    Cuéntanos cómo imaginas tu boda
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="mensaje"
+                                    rows="5"
+                                    maxlength="1000"
+                                    placeholder="Escribe aquí los detalles de tu boda..."
+                                    required></textarea>
+                            </div>
+
+                            <!-- BOTÓN -->
+                            <div class="col-12">
+
+                                <button
+                                    type="submit"
+                                    class="btn boton-bootstrap w-100">
+
+                                    ENVIAR SOLICITUD
+
+                                    <i class="bi bi-send ms-2"></i>
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                    <!-- MENSAJE DE RESPUESTA -->
+                    <div
+                        id="mensajeFormulario"
+                        class="mensaje-formulario"
+                        role="status"
+                        aria-live="polite">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FRASE FINAL -->
+<section class="frase-contacto">
+    <div class="container text-center">
+
+        <i class="bi bi-heart"></i>
+
+        <h2>Las mejores historias comienzan con un sí.</h2>
+
+        <p>Dulce Momento, haciendo eterno cada instante.</p>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-principal">
+    <div class="container">
+
+        <div class="row gy-4">
+
+            <div class="col-md-4">
+
+                <h2 class="footer-marca">
+                    Dulce <span>Momento</span>
+                </h2>
+
+                <p class="footer-descripcion">
+                    Creamos bodas únicas y momentos inolvidables.
+                    Nos encargamos de cada detalle para convertir
+                    tus sueños en una hermosa realidad.
+                </p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h3 class="footer-titulo">Enlaces rápidos</h3>
+
+                <ul class="footer-enlaces">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="productos.html">Servicios</a></li>
+                    <li><a href="contacto.html">Contáctanos</a></li>
+                </ul>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h3 class="footer-titulo">Contáctanos</h3>
+
+                <p>
+                    <i class="bi bi-envelope"></i>
+                    asesoria@dulcemomento.com
+                </p>
+
+                <p>
+                    <i class="bi bi-telephone"></i>
+                    +57 3046429313
+                </p>
+
+                <p>
+                    <i class="bi bi-geo-alt"></i>
+                    Medellín, Colombia
+                </p>
+
+                <div class="footer-redes">
+
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-whatsapp"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</footer>
+  
+<div class="modal fade" id="modalSitios" tabindex="-1"
+     aria-labelledby="tituloSitios" aria-hidden="true">
+
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="tituloSitios">
+                    Sitios de interés
+                </h5>
+
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Cerrar"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <a href="https://allegraweddings.co/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="tarjeta-modal enlace-planeador">
+                            Allegra Weddings
+                            <i class="bi bi-box-arrow-up-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="col-md-4">
+                        <a href="https://bottier.co/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="tarjeta-modal enlace-planeador">
+                            Bottier
+                            <i class="bi bi-box-arrow-up-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="col-md-4">
+                        <a href="https://www.bestialweddings.com/es/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="tarjeta-modal enlace-planeador">
+                            Bestial Weddings
+                            <i class="bi bi-box-arrow-up-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalLogin" tabindex="-1" aria-labelledby="tituloLogin" aria-hidden="true">
+ <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable"><div class="modal-content">
+  <div class="modal-header"><h5 class="modal-title" id="tituloLogin">Dulce Momento</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+  <div class="modal-body" id="contenidoModal"></div>
+ </div></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JAVASCRIPT PROPIO -->
+<script src="js/app.js"></script>
+
+</body>
+</html>
